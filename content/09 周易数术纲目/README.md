@@ -159,4 +159,4 @@ flowchart TD
 
 ---
 
-<sub>© 2026 徐时言 · 《09 周易数术纲目》 · 徐时言-易经研究 · 采用 CC BY-NC-ND 4.0 许可， 转载请署名并注明来源 https://wole278.github.io/xushiyan-YiJing/ · 禁止商业使用与改编传播 · 商业授权：wole278@hotmail.com / 微信 wole278</sub>
+<sub>© 2026 临观阁主徐时言 · 《09 周易数术纲目》 · 临观阁 · 采用 CC BY-NC-ND 4.0 许可， 转载请署名并注明来源 https://wole278.github.io/xushiyan-YiJing/ · 禁止商业使用与改编传播 · 商业授权：wole278@hotmail.com / 微信 wole278</sub>

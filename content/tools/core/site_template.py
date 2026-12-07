@@ -10,7 +10,8 @@ INDEX_HTML = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>易经研究、笺注与审议体系 — 东方唯物学术门户</title>
+  <title>临观阁</title>
+  <meta name="author" content="临观阁主徐时言" />
   <meta name="description" content="以历史唯物辩证法为方法、以生生为唯一价值标尺、以四重证据法与384爻实证回测为基准的现代学术级《周易》研究门户。" />
   <!-- Google Fonts: Noto Serif SC & Noto Sans SC -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,7 +31,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
         <a href="#/" class="brand-link">
           <span class="brand-seal">易</span>
           <div class="brand-text">
-            <span class="brand-title">徐时言-易经研究</span>
+            <span class="brand-title">临观阁</span>
             <span class="brand-sub">ZhouYi Research &amp; Review System</span>
           </div>
         </a>
@@ -69,7 +70,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
           <span class="meta-pill">四重证据法</span>
           <span class="meta-pill">384爻全样本回测 η²=0.131</span>
         </div>
-        <h1 class="hero-title">周易笺注、元研究与四级审议体系</h1>
+        <h1 class="hero-title">临观阁 · 周易笺注、元研究与四级审议体系</h1>
         <p class="hero-subtitle">
           以<strong>历史唯物主义与《矛盾论》</strong>为方法底座，以<strong>“生生”</strong>为唯一价值标尺，<br class="desktop-br"/>
           深融<strong>商周考古实物、出土甲骨金文简帛与先秦古经传注</strong>的现代学术级《周易》研究文库
@@ -186,7 +187,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
       <div class="footer-inner">
         <div class="footer-brand">
           <span class="brand-seal small">易</span>
-          <span>周易笺注、元研究与审议体系（xushiyan-YiJing）</span>
+          <span>临观阁（xushiyan-YiJing）· 临观阁主徐时言</span>
         </div>
         <div class="footer-meta">
           基于唯物辩证法 · 生生价值标尺 · 四重证据法 · 384 爻实证回测构建 ｜ <a href="#/doc/README.md">查看项目总览 README</a>
@@ -2835,7 +2836,7 @@ PORTAL_JS = r"""/* =============================================================
     // 刷新左侧目录高亮并滚动到顶部
     renderSidebar(document.getElementById("sidebarFilterInput").value);
     window.scrollTo({ top: 0, behavior: "instant" });
-    document.title = `${meta.title} — 周易研究学术门户`;
+    document.title = `${meta.title} — ${state.manifest?.siteTitle || "临观阁"}`;
   }
 
   // 10. 构建右侧章节大纲 (Right Outline)
@@ -4199,7 +4200,7 @@ PORTAL_JS = r"""/* =============================================================
     // 显示首页门户
     document.getElementById("readerView").classList.add("hidden");
     document.getElementById("homeView").classList.remove("hidden");
-    document.title = "周易笺注、元研究与审议体系 — 东方唯物学术门户";
+    document.title = state.manifest?.siteTitle || "临观阁";
 
     if (hash === "#/hexagrams") {
       document.querySelector('.nav-item[data-nav="hexagrams"]')?.classList.add("active");

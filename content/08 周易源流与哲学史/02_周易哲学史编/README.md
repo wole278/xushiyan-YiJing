@@ -44,4 +44,4 @@
 
 ---
 
-<sub>© 2026 徐时言 · 《02 周易哲学史编（从先秦生生萌芽到当代实践唯物论）》 · 徐时言-易经研究 · 采用 CC BY-NC-ND 4.0 许可， 转载请署名并注明来源 https://wole278.github.io/xushiyan-YiJing/ · 禁止商业使用与改编传播 · 商业授权：wole278@hotmail.com / 微信 wole278</sub>
+<sub>© 2026 临观阁主徐时言 · 《02 周易哲学史编（从先秦生生萌芽到当代实践唯物论）》 · 临观阁 · 采用 CC BY-NC-ND 4.0 许可， 转载请署名并注明来源 https://wole278.github.io/xushiyan-YiJing/ · 禁止商业使用与改编传播 · 商业授权：wole278@hotmail.com / 微信 wole278</sub>

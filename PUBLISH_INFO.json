@@ -1,10 +1,10 @@
 {
-  "site_title": "徐时言-易经研究",
+  "site_title": "临观阁",
   "site_url": "https://wole278.github.io/xushiyan-YiJing/",
-  "author": "徐时言",
+  "author": "临观阁主徐时言",
   "copyright_years": "2026",
-  "source_commit": "be7ce71",
-  "published_at": "2026-12-01T15:53:56Z",
+  "source_commit": "8c71732",
+  "published_at": "2026-12-07T02:09:08Z",
   "documents": 167,
   "branches": {
     "02 元研究": 9,
@@ -27,5 +27,5 @@
     "content": "CC-BY-NC-ND-4.0",
     "code": "PolyForm-Noncommercial-1.0.0"
   },
-  "footer_notice": "© 2026 徐时言 · 文章 <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans\" target=\"_blank\" rel=\"noopener\">CC BY-NC-ND 4.0</a> · 代码 PolyForm Noncommercial 1.0.0 · 禁止商用与改编传播 · 商业授权：wole278@hotmail.com / 微信 wole278"
+  "footer_notice": "© 2026 临观阁主徐时言 · 文章 <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans\" target=\"_blank\" rel=\"noopener\">CC BY-NC-ND 4.0</a> · 代码 PolyForm Noncommercial 1.0.0 · 禁止商用与改编传播 · 商业授权：wole278@hotmail.com / 微信 wole278"
 }

@@ -43,7 +43,14 @@ if title:
 idx = out / "index.html"
 page = idx.read_text(encoding="utf-8")
 if title:
-    page = re.sub(r"<title>[^<]*</title>", f"<title>{htmllib.escape(title)}</title>", page, count=1)
+    escaped_title = htmllib.escape(title)
+    page = re.sub(r"<title>[^<]*</title>", f"<title>{escaped_title}</title>", page, count=1)
+    page = re.sub(
+        r'(<span class="brand-title">)[^<]*(</span>)',
+        rf"\g<1>{escaped_title}\g<2>",
+        page,
+        count=1,
+    )
 
 # 2) 核心专论分类标签：按实际有专论的分支自动生成
 featured_mods = {d["module"] for d in manifest.get("featuredPapers", [])}
@@ -59,9 +66,24 @@ page = re.sub(
     page, count=1, flags=re.S,
 )
 
-# 3) 版权 meta（公开内容用于分享，不设反爬标记）
+# 3) 版权与作者 meta（公开内容用于分享，不设反爬标记）
 years = info.get("copyright_years", "")
 author = info.get("author", "")
+if author:
+    escaped_author = htmllib.escape(author, quote=True)
+    if 'name="author"' in page:
+        page = re.sub(
+            r'<meta name="author" content="[^"]*"\s*/?>',
+            f'<meta name="author" content="{escaped_author}" />',
+            page,
+            count=1,
+        )
+    else:
+        page = page.replace(
+            "<head>",
+            f'<head>\n  <meta name="author" content="{escaped_author}" />',
+            1,
+        )
 if 'name="copyright"' not in page:
     page = page.replace(
         "<head>",

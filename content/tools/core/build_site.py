@@ -584,7 +584,8 @@ def build_site(out_dir: Path):
     featured_papers.sort(key=lambda x: (x["tier"], x["module"], x["id"]))
 
     manifest_payload = {
-        "siteTitle": "周易笺注、元研究与审议体系",
+        "siteTitle": "临观阁",
+        "siteAuthor": "临观阁主徐时言",
         "siteSubtitle": "历史唯物主义 · 考古实物研究 · 古经传注研究 三维交叉融合学术门户",
         "stats": {
             "totalDocs": len(manifest_docs),
@@ -650,7 +651,7 @@ def serve_site(out_dir: Path, port: int = 8000):
     with socketserver.TCPServer(("127.0.0.1", port), handler) as httpd:
         url = f"http://127.0.0.1:{port}"
         print(f"\n======================================================================")
-        print(f" 🏛️ 周易研究个人主页本地预览已启动: {url}")
+        print(f" 🏛️ 临观阁个人主页本地预览已启动: {url}")
         print(f" 按 Ctrl+C 停止服务")
         print(f"======================================================================\n")
         try:

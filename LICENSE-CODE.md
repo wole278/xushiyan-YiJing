@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 徐时言 (https://github.com/wole278/xushiyan-YiJing)
+Required Notice: Copyright (c) 2026 临观阁主徐时言 (https://github.com/wole278/xushiyan-YiJing)
 
 # PolyForm Noncommercial License 1.0.0
 

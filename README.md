@@ -1,4 +1,4 @@
-# 徐时言-易经研究 · xushiyan-YiJing
+# 临观阁 · xushiyan-YiJing
 
 《周易》笺注、元研究、词义训诂与融合研究的**公开成品库**。
 
@@ -6,7 +6,7 @@
 - 📂 **原文**：[`content/`](./content/)（Markdown，可直接在 GitHub 上阅读）
 - 🔖 **版本信息**：[`PUBLISH_INFO.json`](./PUBLISH_INFO.json)（发布时间、来源提交、文档数）
 
-## 内容范围（共 6 个分支、167 篇，更新于 2026-12-01）
+## 内容范围（共 6 个分支、167 篇，更新于 2026-12-07）
 
 | 模块 | 篇数 | 说明 |
 |---|---|---|
@@ -34,4 +34,4 @@
 
 ## 引用格式
 
-> 徐时言.《周易笺注》（或具体篇名）. 徐时言-易经研究. https://github.com/wole278/xushiyan-YiJing ，访问日期：YYYY-MM-DD. 采用 CC BY-NC-ND 4.0 许可。
+> 临观阁主徐时言.《周易笺注》（或具体篇名）. 临观阁. https://github.com/wole278/xushiyan-YiJing ，访问日期：YYYY-MM-DD. 采用 CC BY-NC-ND 4.0 许可。
