@@ -137,6 +137,12 @@ TIER_1_RONGHE = {
     "04_藏礼于器_周易中的用器研究.md",
 }
 
+# 网页版单独隐藏的文档（保留仓库源码，不在网页版目录树、精选展台与搜索索引中显示）
+HIDDEN_DOCS = {
+    "02 元研究/乾坤生息论.md",
+    "02 元研究/互卦化生论.md",
+}
+
 
 MODULE_DIR_RE = re.compile(r"^(\d{2})[ _](.+)$")
 DEFAULT_ICON = "📚"
@@ -380,6 +386,8 @@ def build_site(out_dir: Path):
         mdir = ROOT_DIR / mod["dir"]
         if mdir.exists():
             for p in sorted(mdir.rglob("*.md")):
+                if p.relative_to(ROOT_DIR).as_posix() in HIDDEN_DOCS:
+                    continue
                 all_md_files.append((mod["code"], p))
 
     all_known_paths = {p.relative_to(ROOT_DIR).as_posix() for _, p in all_md_files}
